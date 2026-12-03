@@ -1,5 +1,11 @@
 # Encrypted Case Log
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-encrypted-case-log — Per-patient clinical notes encrypted on the device with AES-256-GCM — offline, no account, no server." width="100%">
+</p>
+<!-- visual:end -->
+
 [![Live](docs/assets/badge-live.svg)](https://drsamonline.github.io/app-encrypted-case-log/play/)
 ![Crypto](docs/assets/badge-crypto.svg)
 ![Offline](docs/assets/badge-offline.svg)
